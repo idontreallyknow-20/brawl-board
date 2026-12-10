@@ -1,0 +1,91 @@
+{
+  "checkedOn": "2026-11-19",
+  "about": "Brawl Stars upgrade costs as of 2026-11-19. Supercell publishes no single cost table and its support pages could not be read, so each block says which sources agree. verified: true means two sources agree on every number in the block.",
+  "blocks": {
+    "power": {
+      "verified": true,
+      "checkedOn": "2026-11-19",
+      "source": ["ctbsdb.com/ctbs/en/tools/upgrade", "sports360news.com/en/esports/brawl-stars-upgrade-costs-explained/11143150 (checked by them 2026-10-16)"],
+      "note": "power 11 is still the cap; buffies came instead of a power 12 (supercell blog, 2025-11-26)",
+      "steps": [
+        { "from": 1, "to": 2, "coins": 20, "powerPoints": 20 },
+        { "from": 2, "to": 3, "coins": 35, "powerPoints": 30 },
+        { "from": 3, "to": 4, "coins": 75, "powerPoints": 50 },
+        { "from": 4, "to": 5, "coins": 140, "powerPoints": 80 },
+        { "from": 5, "to": 6, "coins": 290, "powerPoints": 130 },
+        { "from": 6, "to": 7, "coins": 480, "powerPoints": 210 },
+        { "from": 7, "to": 8, "coins": 800, "powerPoints": 340 },
+        { "from": 8, "to": 9, "coins": 1250, "powerPoints": 550 },
+        { "from": 9, "to": 10, "coins": 1875, "powerPoints": 890 },
+        { "from": 10, "to": 11, "coins": 2800, "powerPoints": 1440 }
+      ]
+    },
+    "gadget": {
+      "verified": true,
+      "checkedOn": "2026-11-19",
+      "source": ["ctbsdb.com/ctbs/en/tools/upgrade", "sports360news.com/en/esports/brawl-stars-upgrade-costs-explained/11143150"],
+      "coins": 1000,
+      "count": 2,
+      "note": "from power 7"
+    },
+    "starPower": {
+      "verified": true,
+      "checkedOn": "2026-11-19",
+      "source": ["ctbsdb.com/ctbs/en/tools/upgrade", "sports360news.com/en/esports/brawl-stars-upgrade-costs-explained/11143150"],
+      "coins": 2000,
+      "count": 2,
+      "note": "from power 9"
+    },
+    "gears": {
+      "verified": true,
+      "checkedOn": "2026-11-19",
+      "source": ["timesaver.gg/blog/brawl-stars-gears-guide-september-2026", "mobilematters.gg/brawl-stars/all-gears-in-brawl-stars-explained"],
+      "coins": 1000,
+      "count": 2,
+      "note": "priced at a super rare gear; an epic gear is 1,500 and a mythic gear 2,000. slots open at power 8 and 10. brawlers that got buffies lost their epic and mythic gears"
+    },
+    "hypercharge": {
+      "verified": true,
+      "checkedOn": "2026-11-19",
+      "source": ["ctbsdb.com/ctbs/en/tools/upgrade", "sports360news.com/en/esports/brawl-stars-upgrade-costs-explained/11143150"],
+      "coins": 5000,
+      "note": "from power 11"
+    },
+    "buffies": {
+      "verified": true,
+      "checkedOn": "2026-11-19",
+      "source": ["supercell.com/en/games/brawlstars/blog/news/new-power-brawl-pass-changes-and-a-new-starr-drop-2", "gamingonphone.com/news/brawl-stars-december-2025-update-brings-buffies-claw-machine-brawl-pass-changes"],
+      "count": 3,
+      "perDraw": { "coins": 1000, "powerPoints": 2000 },
+      "chance": null,
+      "oddsPublished": false,
+      "note": "claw machine, 1,000 coins and 2,000 power points a pull, always a buffie but for a random owned brawler; odds not published, so no total. gem shop is about 149, 179 and 199 gems (one guide, approximate)"
+    },
+    "unlock": {
+      "verified": true,
+      "checkedOn": "2026-11-19",
+      "source": ["supercell.com/en/games/brawlstars/blog/release-notes/release-notes-august-2026", "trophycoach.com/brawl-stars/guides/brawl-stars-brawler-blast-guide"],
+      "note": "credits in brawler blast",
+      "byRarity": {
+        "rare": { "credits": 160 },
+        "super rare": { "credits": 430 },
+        "epic": { "credits": 925 },
+        "mythic": { "credits": 1900 },
+        "legendary": { "credits": 3800 },
+        "ultra legendary": { "credits": 5500 }
+      }
+    }
+  },
+  "random": {
+    "checkedOn": "2026-11-19",
+    "note": "odds as reported by guides that quote supercell's in-game odds pages; supercell's own pages could not be read. none of these has a pity rule.",
+    "draws": [
+      { "what": "a legendary starr drop", "per": "starr drop", "chance": 0.02, "pity": null, "verified": true, "source": ["timesaver.gg/blog/brawl-stars-starr-drops-july-2026", "west-games.com/brawl-stars-drop-rate-calculator"] },
+      { "what": "a mythic or better starr drop", "per": "starr drop", "chance": 0.07, "pity": null, "verified": true, "source": ["timesaver.gg/blog/brawl-stars-starr-drops-july-2026", "west-games.com/brawl-stars-drop-rate-calculator"] },
+      { "what": "a hypercharge from a starr drop", "per": "starr drop", "chance": 0.003658, "pity": null, "verified": true, "source": ["timesaver.gg/blog/brawl-stars-starr-drops-july-2026", "west-games.com/brawl-stars-drop-rate-calculator"], "note": "2% legendary x 18.29% hypercharge, for a random brawler" },
+      { "what": "a legendary brawler from a starr drop", "per": "starr drop", "chance": 0.000488, "pity": null, "verified": true, "source": ["timesaver.gg/blog/brawl-stars-starr-drops-july-2026", "west-games.com/brawl-stars-drop-rate-calculator"], "note": "2% legendary x 2.44%" },
+      { "what": "an ultra chaos drop", "per": "chaos drop", "chance": 0.02, "pity": null, "verified": true, "source": ["timesaver.gg (supercell chaos drop chances, 2026-10-25)", "west-games.com/brawl-stars-drop-rate-calculator"] },
+      { "what": "a buffie from a chaos drop", "per": "chaos drop", "chance": null, "pity": null, "verified": false, "source": ["timesaver.gg"], "note": "one guide only (26.74% of ultra), another says 24.75%" }
+    ]
+  }
+}

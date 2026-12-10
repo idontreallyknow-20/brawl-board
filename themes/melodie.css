@@ -1,0 +1,45 @@
+/* melodie: after hours, plum-black with one soft hot pink. The whole skin is this one token file. */
+.bb[data-theme='melodie'] {
+  --bb-bg: #120d14;
+  --bb-panel: #1a131d;
+  --bb-panel-2: #221a26;
+  --bb-line: #33283a;
+  --bb-text: #f4eaf0;
+  --bb-muted: #a8949f;
+  --bb-faint: #6f5f6a;
+  --bb-accent: #ff8fc8;
+  --bb-accent-ink: #120d14;
+  /* one accent: pink is the user and the big player. lilac is only the ranked elo line and ruler.
+     a second player is off-white; a bad number is plain text with its minus sign, never red. */
+  --bb-second: #f4eaf0;
+  --bb-elo: #b9a6ff;
+  --bb-alert: #f4eaf0;
+  --bb-loss: #6f5f6a;
+  --bb-draw: #3d3044;
+  --bb-line-w: 1px;
+  --bb-series: #ff8fc8;
+  --bb-mono: 'Maple Mono NF', 'Noto Sans KR', 'Segoe UI Emoji', monospace;
+  --bb-display: 'Instrument Serif', 'Noto Sans KR', 'Segoe UI Emoji', serif;
+  --bb-display-style: italic;
+  --bb-display-weight: 400;
+  --bb-display-track: -0.01em;
+  --bb-display-leading: 1.05;
+  --bb-display-scale: 1.2;
+  --bb-num: 'Maple Mono NF', monospace;
+  --bb-num-weight: 400;
+  --bb-num-track: -0.03em;
+  --bb-num-scale: 1;
+  --bb-heat-1: #33243a;
+  --bb-heat-2: #6b4a66;
+  --bb-heat-3: #b98aa6;
+  --bb-heat-4: #f4eaf0;
+  /* rank tiers stay quiet in this skin: no colour of their own */
+  --bb-tier-bronze: #a8949f;
+  --bb-tier-silver: #a8949f;
+  --bb-tier-gold: #a8949f;
+  --bb-tier-diamond: #a8949f;
+  --bb-tier-mythic: #a8949f;
+  --bb-tier-legendary: #a8949f;
+  --bb-tier-masters: #a8949f;
+  --bb-tier-pro: #a8949f;
+}

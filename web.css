@@ -1,0 +1,13 @@
+/* Website only: the page behind the board, and the controls that need the desktop app hidden. */
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+  background: #120d14;
+  color-scheme: dark;
+}
+.bb-board .bb-add,
+.bb-board .bb-add-note,
+.bb-board [data-role='edit'] {
+  display: none !important;
+}
